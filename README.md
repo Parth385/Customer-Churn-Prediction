@@ -217,8 +217,6 @@ Customer-Churn-Prediction/
 ├── outputs/
 │   └── figures/
 │
-├── models/
-│
 ├── README.md
 │
 └── requirements.txt
