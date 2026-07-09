@@ -205,22 +205,32 @@ The final tuned Random Forest model was evaluated on the unseen test set.
 
 ---
 
-# 📁 Project Structure
+# 🔮 Example Prediction
 
+The trained model can predict whether a new customer is likely to churn based on their profile.
+
+### Example Customer
+
+| Feature | Value |
+|---------|------|
+| Age | 35 |
+| Gender | Male |
+| Tenure | 48 Months |
+| Usage Frequency | 25 |
+| Support Calls | 1 |
+| Payment Delay | 0 Days |
+| Subscription Type | Premium |
+| Total Spend | ₹900 |
+| Last Interaction | 5 Days |
+
+### Prediction
+
+```text
+Prediction            : Customer is likely to Stay ✅
+Churn Probability     : 3.17%
 ```
-Customer-Churn-Prediction/
-│
-├── data/
-│
-├── notebooks/
-│
-├── outputs/
-│   └── figures/
-│
-├── README.md
-│
-└── requirements.txt
-```
+
+The low churn probability suggests that this customer exhibits strong retention characteristics, including long tenure, high spending, frequent product usage, minimal support requests, and no payment delays.
 
 ---
 
